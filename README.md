@@ -32,7 +32,7 @@ The objective is to propose a more structured and measurable document-management
 ## Project Objectives
 -  Design a structured, AI-assisted workflow to improve document classification, exception identification and approval tracking while retaining human oversight.
 
-## Tableau Dashboard (https://public.tableau.com/app/profile/sybal.dsilva/viz/AI-EnabledConstructionOperationsWorkflowPersonalPortofolioProject/SubcontractorDocumentOperationsDashboard)
+## [Tableau Dashboard] (https://public.tableau.com/app/profile/sybal.dsilva/viz/AI-EnabledConstructionOperationsWorkflowPersonalPortofolioProject/SubcontractorDocumentOperationsDashboard)
  ![Subcontractor Document Operations Dashboard](dashboard/dashboard_overview.png)
 
 ### Key Performance Indicators
